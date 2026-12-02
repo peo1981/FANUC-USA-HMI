@@ -1,0 +1,18 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Demo
+  Type: BaseObjectType
+  Children:
+  - Name: MotionEnabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+  - Name: Buffer1Filled
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Buffer2Filled
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
