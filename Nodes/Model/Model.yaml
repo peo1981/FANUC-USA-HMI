@@ -7,7 +7,6 @@ Children:
   - Name: MotionEnabled
     Type: BaseDataVariableType
     DataType: Boolean
-    Value: false
   - Name: Buffer1Filled
     Type: BaseDataVariableType
     DataType: Boolean
@@ -15,42 +14,259 @@ Children:
   - Name: Buffer2Filled
     Type: BaseDataVariableType
     DataType: Boolean
-    Value: false
 - Name: ProductionDemo
   Type: BaseObjectType
   Children:
   - Name: SelectedProgram
+    Id: g=9c3461eb36fb53d78a9ed5807b8443ba
     Type: BaseDataVariableType
     DataType: String
     Value: "12 ROLLS / 6+6"
-    Id: g=9c3461eb36fb53d78a9ed5807b8443ba
+  - Name: TotalRolls
+    Id: g=0e256ac5ee785da08873369b8108e71f
+    Type: BaseDataVariableType
+    DataType: Int64
+  - Name: CompletedTrays
+    Id: g=f2ef8ea0a04c59c5a893b6de32c7d324
+    Type: BaseDataVariableType
+    DataType: Int64
+  - Name: LayerRolls
+    Id: g=e09848be485c5fbf8989ddd1aca4cf54
+    Type: BaseDataVariableType
+    DataType: Int64
+  - Name: SampleRolls
+    Id: g=a9fac45000b5528bb0eb251f7ab938e2
+    Type: BaseDataVariableType
+    DataType: Int64
+  - Name: SampleTrays
+    Id: g=0e86712dd23a5a0f8075d1ae853daca3
+    Type: BaseDataVariableType
+    DataType: Int64
+  - Name: ActiveProgram
+    Id: g=6b0abb7bb25c5a3aa673dc425581a91a
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "NONE / STOPPED"
+- Name: OperatorDemo
+  Type: BaseObjectType
+  Children:
+  - Name: ShowOverview
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+    Id: g=134d2f4858a251e1bf4b117dd4c097c3
+  - Name: ShowPrograms
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=82c39b51089e5ad295e9e23545bc1cdb
+  - Name: ShowProduction
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=7a863c40963e595cb47f3602b2542df3
+  - Name: ShowStations
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=5f7c0243f19e5ed98e091a718f743265
+  - Name: ShowManual
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=a54e0450645157c6b4900b6d2937909c
+  - Name: ShowDoors
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=57ad6820d6055580b3243f7ee716ad56
+  - Name: ShowAlarms
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=beca63be47f55165a2b82b8f42838288
+  - Name: ShowSettings
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=4fe07d3374ea5481bec2ff9ae8cce999
+  - Name: ShowVision
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=086efba57a0a5af4aaaf0ba9c33608bf
+  - Name: LightTheme
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+    Id: g=de56db7a655e528dbe014af9ed54b4cb
+  - Name: DarkTheme
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=239b9eb9e2645095b9341360af266a81
+  - Name: BypassBanner
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=c3fe2f40b36f5d638f3535e5299865ea
+  - Name: SelectedProgram
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "12 rolls/tray (6+6)"
+    Id: g=48c37d3a4e29541f849f2e663d7640d6
+  - Name: ActiveProgram
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "NONE"
+    Id: g=f5865a36092d51de9c1bb57efc97045c
+  - Name: LineState
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "STOPPED / DEMO"
+    Id: g=56cd60c43001539b99a4bfa034ce695e
+  - Name: Mode
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "AUTO / DEMO"
+    Id: g=f218036e67275c5ebd35dade4471e9f3
+  - Name: FeedState
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "OFF / DEMO"
+    Id: g=8f40254c5189558eb9ce2828adab3136
+  - Name: LastRequest
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "No request"
+    Id: g=83635e6b840c5e0c82edc2b891ac3e71
+  - Name: AirState
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=c46616b47a4757c7bf117c025e72cb2a
+  - Name: PacklineState
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=eeb3b13acefe57c6a52d79bb6349634b
+  - Name: DoorLockState
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=39b0d9e4ef74512eb5392b3d681ea5e5
+  - Name: AlarmSummary
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "No PLC connection - machine alarms unknown"
+    Id: g=d2ab4212383b5b5e9ee5cefe04a71215
+  - Name: ShiftRolls
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=7bde3ba622f451eb9a62b48965bd640d
+  - Name: ShiftTrays
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=45c28824a1455637b818f3140f2557db
+  - Name: SessionRolls
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=7cdb880f5f185f1a9fb85234d8af838d
+  - Name: SessionTrays
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=427c49bd889e5caf86efd2eb7f60c774
   - Name: TotalRolls
     Type: BaseDataVariableType
     DataType: Int64
     Value: 0
-    Id: g=0e256ac5ee785da08873369b8108e71f
-  - Name: CompletedTrays
+    Id: g=c4d29a821c345c03a5c2086323d2a762
+  - Name: TotalTrays
     Type: BaseDataVariableType
     DataType: Int64
     Value: 0
-    Id: g=f2ef8ea0a04c59c5a893b6de32c7d324
-  - Name: LayerRolls
-    Type: BaseDataVariableType
-    DataType: Int64
-    Value: 0
-    Id: g=e09848be485c5fbf8989ddd1aca4cf54
+    Id: g=cf27e09762cb5a6599845eb0f197e41d
   - Name: SampleRolls
     Type: BaseDataVariableType
     DataType: Int64
     Value: 0
-    Id: g=a9fac45000b5528bb0eb251f7ab938e2
+    Id: g=31339f43acc85ea3ab33f99c944b0dc2
   - Name: SampleTrays
     Type: BaseDataVariableType
     DataType: Int64
     Value: 0
-    Id: g=0e86712dd23a5a0f8075d1ae853daca3
-  - Name: ActiveProgram
+    Id: g=5b10572778645739a777afaf2224b112
+  - Name: FeedDelay
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 0.0
+    Id: g=cf501f3fcaa158c5804cfa22c6370c74
+  - Name: ProductSpeedPercent
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 0.0
+    Id: g=949f22be775c50e19c908b2c0134fd15
+  - Name: IndexSpeedPercent
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 0.0
+    Id: g=f0c77bd09a6d5d00a5adf3f72b065d67
+  - Name: IndexStopPosition
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 0.0
+    Id: g=664775729f1c558e8dc432f01799261b
+  - Name: BufferOpenTime
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 0.0
+    Id: g=de2b056e170c5023a4bdb0dd26b30bdb
+  - Name: Door0
     Type: BaseDataVariableType
     DataType: String
-    Value: "NONE / STOPPED"
-    Id: g=6b0abb7bb25c5a3aa673dc425581a91a
+    Value: "UNKNOWN"
+    Id: g=d4c1a9d8886a50c7ab59eb3ae82fcacf
+  - Name: Door1
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=681813108e7f5951acc3bc83d48909bb
+  - Name: Door2
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=58e3b43aaef55096abddddc8089bfc69
+  - Name: Door3
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=3a83f5986d62530ebe4473a7cd171370
+  - Name: Door4
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=e530e418fc6d5884a43b6274ee283ee9
+  - Name: Door5
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=c536ebce7e355291a83f73014713a64f
+  - Name: Door6
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=b93c4a0e02c25d73b8f08c63c8a01ba2
+  - Name: Door7
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "UNKNOWN"
+    Id: g=11320e32fd87505e8985b5a479886154
+  - Name: ManualEnabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: false
+    Id: g=9456ee7a9d8650d4a91755d13e813d04
