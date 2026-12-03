@@ -1,12 +1,11 @@
-# FANUC USA — Video Dashboard Rev04
+# FANUC USA — Simulator Rev06
 
-Offline UI prototype, 2026-12-03. Native Video centered on a 1280x800 light dashboard. User-supplied clip is a temporary illustration of another machine, not FANUC configuration evidence. Original source unchanged.
+English-only, two themes, offline UI prototype. Run/Stop switches illustration state and three robot demo labels. No cloud video control; MP4 retained as resource for future desktop test. One overview PNG reused without adding large images.
 
-After Pull/reopen, confirm REV04. Video should auto-play muted and loop. PLAY PREVIEW, PAUSE PREVIEW and STOP / RESTART POSITION call native Video methods only. No PLC commands; robot/conveyor/safety status unknown. Configuration cards show 3 delta robots, 2 conveyors, 6 buffers with 6 slots each. Navigation captions are prototype layout, not implemented pages.
+Eight navigation sections: Overview, Robots, Conveyors, Buffers, Air/Trays, Stations, Camera, Messages. Supplies page offers air present/lost and trays available/low/empty. Stations page injects three robot faults and conveyor index timeout. Reset clears injected message and station summary only, not all demo inputs.
 
-Video path: ProjectFiles/Video/kling_20260517_VIDEO_Image1Indu_5430_0.mp4. Replace media later while preserving UI. Original user sketch retained hidden.
+Light and dark are separate UI instances; each retains its own demo state, so a theme switch is not a shared machine-state test. No live values or safety states. No scheduled timers, actual process sequencer or PLC control. Camera view reserved; URL, protocol and credentials not supplied; no invented stream.
 
-Local checks cover YAML, resources and event pointers; actual cloud/native playback PENDING. Codec marker avc1 indicates AVC, not proof of successful runtime decode. Previous animation workbench Rev03 had no motion per user report. Rollback source available at commit 1bcf09b and dated backup. Do not deploy onto equipment.
+Transport configuration: two trays per index; three indexes between adjacent robot zones (two intermediate transit stops); six buffers, six slots each. A/B/C process basis remains subject to commissioning and validation. Demo actions do not implement machine interlocks.
 
-## Rev05 navigation and cloud limitation
-Five menu buttons now switch central pages: Overview, Robots, Conveyors, Buffers, Messages. Playback buttons also update a visible command label; this is a requested action, not proof of video playback. Native Video kept for desktop test. Rockwell Studio web release notes list Video and WebBrowser controls as unsupported in the cloud emulator: https://www.rockwellautomation.com/en-cz/docs/factorytalk-optix/current/release-notes-ditamap/application-notes/factorytalk-optix-studio-web.html . This supersedes expectation of cloud playback in Rev04. Exact installed-version behavior and desktop playback remain PENDING. No PLC commands.
+Verification: all YAML parses; sibling names unique; 184 Set targets resolve. Actual Optix runtime interaction and final layout PENDING user Emulator test. Rollback source is b7353de, dated prechange UI backup retained.
