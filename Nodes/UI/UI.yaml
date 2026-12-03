@@ -267,6 +267,7 @@ Children:
       DataType: Boolean
       Value: true
       ModellingRule: Optional
+      Id: g=90d9edd56b955185b6619f06e959ff83
     - Name: Background
       Type: Rectangle
       Children:
@@ -398,7 +399,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"OFFLINE SIMULATOR / REV06"}
+        Value: {"LocaleId":"en-US","Text":"OFFLINE SIMULATOR / REV07"}
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -544,11 +545,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../../Dark/Visible@NodeId"
+                Value: {"IdType":2,"Id":"1d25841af4b75ae4931a98bb5384bb90","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -575,11 +572,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../Visible@NodeId"
+                Value: {"IdType":2,"Id":"90d9edd56b955185b6619f06e959ff83","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -783,6 +776,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"STOPPED / LOCAL DEMO"}
+        Id: g=47760acc091f5630ad5f4215efc57d6f
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -954,6 +948,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"AIR: UNKNOWN"}
+        Id: g=d58d93b855535c2b9952c297d0d21d21
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -989,6 +984,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"TRAY SUPPLY: UNKNOWN"}
+        Id: g=3d06160d26395eb3b40e9fc92360f906
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -1024,6 +1020,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"STATIONS: UNKNOWN"}
+        Id: g=289c60cf40675c18aab75ea448fb0d82
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -1059,6 +1056,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"Preview stopped"}
+        Id: g=62c8418dbddd572bb71ccdbea09dfcc9
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -1169,11 +1167,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MachineState/Text@NodeId"
+                Value: {"IdType":2,"Id":"47760acc091f5630ad5f4215efc57d6f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1200,11 +1194,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../PreviewFeedback/Text@NodeId"
+                Value: {"IdType":2,"Id":"62c8418dbddd572bb71ccdbea09dfcc9","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1231,11 +1221,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState0/Text@NodeId"
+                Value: {"IdType":2,"Id":"dfbfa9aaa7b757a9b82ce61d46c1855f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1262,11 +1248,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState1/Text@NodeId"
+                Value: {"IdType":2,"Id":"4fb3fa9cba895cc6aff06c02b9ff01c6","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1293,11 +1275,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState2/Text@NodeId"
+                Value: {"IdType":2,"Id":"9ffd1b780c635b5e888c5108742fb957","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1324,11 +1302,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RunningFrame/Visible@NodeId"
+                Value: {"IdType":2,"Id":"13519a636af3572eaa85af1de477a62a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -1467,11 +1441,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MachineState/Text@NodeId"
+                Value: {"IdType":2,"Id":"47760acc091f5630ad5f4215efc57d6f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1498,11 +1468,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../PreviewFeedback/Text@NodeId"
+                Value: {"IdType":2,"Id":"62c8418dbddd572bb71ccdbea09dfcc9","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1529,11 +1495,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState0/Text@NodeId"
+                Value: {"IdType":2,"Id":"dfbfa9aaa7b757a9b82ce61d46c1855f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1560,11 +1522,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState1/Text@NodeId"
+                Value: {"IdType":2,"Id":"4fb3fa9cba895cc6aff06c02b9ff01c6","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1591,11 +1549,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState2/Text@NodeId"
+                Value: {"IdType":2,"Id":"9ffd1b780c635b5e888c5108742fb957","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1622,11 +1576,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RunningFrame/Visible@NodeId"
+                Value: {"IdType":2,"Id":"13519a636af3572eaa85af1de477a62a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -1765,11 +1715,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../AlarmText/Text@NodeId"
+                Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1796,11 +1742,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../FaultSummary/Text@NodeId"
+                Value: {"IdType":2,"Id":"289c60cf40675c18aab75ea448fb0d82","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -1865,6 +1807,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=13519a636af3572eaa85af1de477a62a
       - Name: Marker0
         Type: Label
         Children:
@@ -1998,6 +1941,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=a553691097ee5f69b60337e54ed6b31d
       - Name: Surface
         Type: Rectangle
         Children:
@@ -2446,6 +2390,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=40a30442de025f89a42fb6ae3bb9185a
       - Name: Surface
         Type: Rectangle
         Children:
@@ -2964,6 +2909,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=661d7b2fbf82546aa6fd6f8fa81dd199
       - Name: Surface
         Type: Rectangle
         Children:
@@ -3482,6 +3428,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=43d9e509e4c8575dbd2e74446a7be174
       - Name: Surface
         Type: Rectangle
         Children:
@@ -3864,11 +3811,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AirSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"d58d93b855535c2b9952c297d0d21d21","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4007,11 +3950,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AirSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"d58d93b855535c2b9952c297d0d21d21","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4038,11 +3977,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4181,11 +4116,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"3d06160d26395eb3b40e9fc92360f906","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4212,11 +4143,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4355,11 +4282,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"3d06160d26395eb3b40e9fc92360f906","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4386,11 +4309,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4529,11 +4448,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"3d06160d26395eb3b40e9fc92360f906","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4560,11 +4475,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4629,6 +4540,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=07cac1fa66aa5bc9b93838e263e1c030
       - Name: Surface
         Type: Rectangle
         Children:
@@ -4941,11 +4853,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState0/Text@NodeId"
+                  Value: {"IdType":2,"Id":"dfbfa9aaa7b757a9b82ce61d46c1855f","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -4972,11 +4880,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"289c60cf40675c18aab75ea448fb0d82","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5003,11 +4907,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5146,11 +5046,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState1/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4fb3fa9cba895cc6aff06c02b9ff01c6","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5177,11 +5073,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"289c60cf40675c18aab75ea448fb0d82","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5208,11 +5100,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5351,11 +5239,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState2/Text@NodeId"
+                  Value: {"IdType":2,"Id":"9ffd1b780c635b5e888c5108742fb957","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5382,11 +5266,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"289c60cf40675c18aab75ea448fb0d82","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5413,11 +5293,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5556,11 +5432,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"289c60cf40675c18aab75ea448fb0d82","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5587,11 +5459,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"36d334d71e3e59faa0fb10805ded2647","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -5656,6 +5524,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=88b5a06ecb37500695790a108d920116
       - Name: Surface
         Type: Rectangle
         Children:
@@ -6104,6 +5973,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=8987641f4a415aa5a2470f21c0434855
       - Name: Surface
         Type: Rectangle
         Children:
@@ -6521,11 +6391,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6552,11 +6418,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6583,11 +6445,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6614,11 +6472,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6645,11 +6499,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6676,11 +6526,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6707,11 +6553,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6850,11 +6692,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6881,11 +6719,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6912,11 +6746,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6943,11 +6773,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -6974,11 +6800,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7005,11 +6827,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7036,11 +6854,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7179,11 +6993,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7210,11 +7020,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7241,11 +7047,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7272,11 +7074,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7303,11 +7101,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7334,11 +7128,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7365,11 +7155,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7508,11 +7294,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7539,11 +7321,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7570,11 +7348,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7601,11 +7375,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7632,11 +7402,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7663,11 +7429,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7694,11 +7456,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7837,11 +7595,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7868,11 +7622,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7899,11 +7649,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7930,11 +7676,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7961,11 +7703,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -7992,11 +7730,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8023,11 +7757,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8166,11 +7896,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8197,11 +7923,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8228,11 +7950,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8259,11 +7977,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8290,11 +8004,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8321,11 +8031,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8352,11 +8058,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8495,11 +8197,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8526,11 +8224,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8557,11 +8251,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8588,11 +8278,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8619,11 +8305,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8650,11 +8332,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8681,11 +8359,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8824,11 +8498,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"a553691097ee5f69b60337e54ed6b31d","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8855,11 +8525,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"40a30442de025f89a42fb6ae3bb9185a","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8886,11 +8552,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"661d7b2fbf82546aa6fd6f8fa81dd199","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8917,11 +8579,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"43d9e509e4c8575dbd2e74446a7be174","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8948,11 +8606,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"07cac1fa66aa5bc9b93838e263e1c030","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -8979,11 +8633,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"88b5a06ecb37500695790a108d920116","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -9010,11 +8660,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"8987641f4a415aa5a2470f21c0434855","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -9183,6 +8829,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=dfbfa9aaa7b757a9b82ce61d46c1855f
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -9323,6 +8970,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=4fb3fa9cba895cc6aff06c02b9ff01c6
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -9463,6 +9111,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=9ffd1b780c635b5e888c5108742fb957
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -9603,6 +9252,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"No injected demo fault"}
+        Id: g=36d334d71e3e59faa0fb10805ded2647
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -9744,6 +9394,7 @@ Children:
       DataType: Boolean
       Value: false
       ModellingRule: Optional
+      Id: g=1d25841af4b75ae4931a98bb5384bb90
     - Name: Background
       Type: Rectangle
       Children:
@@ -9875,7 +9526,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"OFFLINE SIMULATOR / REV06"}
+        Value: {"LocaleId":"en-US","Text":"OFFLINE SIMULATOR / REV07"}
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10021,11 +9672,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../../Light/Visible@NodeId"
+                Value: {"IdType":2,"Id":"90d9edd56b955185b6619f06e959ff83","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -10052,11 +9699,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../Visible@NodeId"
+                Value: {"IdType":2,"Id":"1d25841af4b75ae4931a98bb5384bb90","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -10260,6 +9903,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"STOPPED / LOCAL DEMO"}
+        Id: g=e807247934085877b2ebeff287d0be76
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10431,6 +10075,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"AIR: UNKNOWN"}
+        Id: g=8728ecf4136d5191bc88254abd898938
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10466,6 +10111,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"TRAY SUPPLY: UNKNOWN"}
+        Id: g=1fe9208825c45950a5cfba15ba3a06a8
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10501,6 +10147,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"STATIONS: UNKNOWN"}
+        Id: g=20b0492e3e655213919192d2e0be4042
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10536,6 +10183,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"Preview stopped"}
+        Id: g=015ecaf6f882583d891dbf49a6aadff6
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -10646,11 +10294,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MachineState/Text@NodeId"
+                Value: {"IdType":2,"Id":"e807247934085877b2ebeff287d0be76","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10677,11 +10321,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../PreviewFeedback/Text@NodeId"
+                Value: {"IdType":2,"Id":"015ecaf6f882583d891dbf49a6aadff6","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10708,11 +10348,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState0/Text@NodeId"
+                Value: {"IdType":2,"Id":"7270727cbaef53059befa5692c5ccce4","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10739,11 +10375,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState1/Text@NodeId"
+                Value: {"IdType":2,"Id":"034b9ff353e85077b3a5ff81e8ca2048","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10770,11 +10402,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState2/Text@NodeId"
+                Value: {"IdType":2,"Id":"e3a4776f7f865ba3b15260e5e89cb513","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10801,11 +10429,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RunningFrame/Visible@NodeId"
+                Value: {"IdType":2,"Id":"4a8bc49bde4f542f8a358b088d7b1c01","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -10944,11 +10568,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MachineState/Text@NodeId"
+                Value: {"IdType":2,"Id":"e807247934085877b2ebeff287d0be76","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -10975,11 +10595,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../PreviewFeedback/Text@NodeId"
+                Value: {"IdType":2,"Id":"015ecaf6f882583d891dbf49a6aadff6","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11006,11 +10622,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState0/Text@NodeId"
+                Value: {"IdType":2,"Id":"7270727cbaef53059befa5692c5ccce4","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11037,11 +10649,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState1/Text@NodeId"
+                Value: {"IdType":2,"Id":"034b9ff353e85077b3a5ff81e8ca2048","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11068,11 +10676,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotState2/Text@NodeId"
+                Value: {"IdType":2,"Id":"e3a4776f7f865ba3b15260e5e89cb513","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11099,11 +10703,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RunningFrame/Visible@NodeId"
+                Value: {"IdType":2,"Id":"4a8bc49bde4f542f8a358b088d7b1c01","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -11242,11 +10842,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../AlarmText/Text@NodeId"
+                Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11273,11 +10869,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../FaultSummary/Text@NodeId"
+                Value: {"IdType":2,"Id":"20b0492e3e655213919192d2e0be4042","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: LocalizedText
@@ -11342,6 +10934,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=4a8bc49bde4f542f8a358b088d7b1c01
       - Name: Marker0
         Type: Label
         Children:
@@ -11475,6 +11068,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=dbccaf4f6d145e869d49bacc948b1a2b
       - Name: Surface
         Type: Rectangle
         Children:
@@ -11923,6 +11517,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=e4001c545c485ca4a95f2f9384641c04
       - Name: Surface
         Type: Rectangle
         Children:
@@ -12441,6 +12036,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=d2fd36ac630a5f6dbf2804299206a033
       - Name: Surface
         Type: Rectangle
         Children:
@@ -12959,6 +12555,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=10e100ebd76658b1b9df464d933a4d9f
       - Name: Surface
         Type: Rectangle
         Children:
@@ -13341,11 +12938,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AirSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"8728ecf4136d5191bc88254abd898938","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13484,11 +13077,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AirSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"8728ecf4136d5191bc88254abd898938","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13515,11 +13104,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13658,11 +13243,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"1fe9208825c45950a5cfba15ba3a06a8","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13689,11 +13270,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13832,11 +13409,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"1fe9208825c45950a5cfba15ba3a06a8","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -13863,11 +13436,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14006,11 +13575,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../TraySummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"1fe9208825c45950a5cfba15ba3a06a8","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14037,11 +13602,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14106,6 +13667,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=02674de4ae8355fba39bd510388655f2
       - Name: Surface
         Type: Rectangle
         Children:
@@ -14418,11 +13980,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState0/Text@NodeId"
+                  Value: {"IdType":2,"Id":"7270727cbaef53059befa5692c5ccce4","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14449,11 +14007,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"20b0492e3e655213919192d2e0be4042","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14480,11 +14034,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14623,11 +14173,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState1/Text@NodeId"
+                  Value: {"IdType":2,"Id":"034b9ff353e85077b3a5ff81e8ca2048","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14654,11 +14200,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"20b0492e3e655213919192d2e0be4042","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14685,11 +14227,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14828,11 +14366,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../RobotState2/Text@NodeId"
+                  Value: {"IdType":2,"Id":"e3a4776f7f865ba3b15260e5e89cb513","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14859,11 +14393,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"20b0492e3e655213919192d2e0be4042","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -14890,11 +14420,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -15033,11 +14559,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../FaultSummary/Text@NodeId"
+                  Value: {"IdType":2,"Id":"20b0492e3e655213919192d2e0be4042","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -15064,11 +14586,7 @@ Children:
                 - Name: VariableToModify
                   Type: BaseDataVariableType
                   DataType: VariablePointer
-                  Children:
-                  - Name: DynamicLink
-                    Type: DynamicLink
-                    DataType: NodePath
-                    Value: "../../../../../../../AlarmText/Text@NodeId"
+                  Value: {"IdType":2,"Id":"4b50ca5ff9fd5dda95535848fff21181","Namespace":7}
                 - Name: Value
                   Type: BaseDataVariableType
                   DataType: LocalizedText
@@ -15133,6 +14651,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=f53ee3afc70f5d0195d772b6065e54ba
       - Name: Surface
         Type: Rectangle
         Children:
@@ -15581,6 +15100,7 @@ Children:
         DataType: Boolean
         Value: false
         ModellingRule: Optional
+        Id: g=3b4f2f33c5995f6b8357cad669ecf05f
       - Name: Surface
         Type: Rectangle
         Children:
@@ -15998,11 +15518,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16029,11 +15545,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16060,11 +15572,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16091,11 +15599,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16122,11 +15626,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16153,11 +15653,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16184,11 +15680,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16327,11 +15819,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16358,11 +15846,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16389,11 +15873,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16420,11 +15900,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16451,11 +15927,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16482,11 +15954,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16513,11 +15981,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16656,11 +16120,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16687,11 +16147,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16718,11 +16174,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16749,11 +16201,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16780,11 +16228,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16811,11 +16255,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16842,11 +16282,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -16985,11 +16421,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17016,11 +16448,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17047,11 +16475,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17078,11 +16502,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17109,11 +16529,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17140,11 +16556,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17171,11 +16583,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17314,11 +16722,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17345,11 +16749,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17376,11 +16776,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17407,11 +16803,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17438,11 +16830,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17469,11 +16857,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17500,11 +16884,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17643,11 +17023,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17674,11 +17050,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17705,11 +17077,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17736,11 +17104,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17767,11 +17131,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17798,11 +17158,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17829,11 +17185,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -17972,11 +17324,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18003,11 +17351,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18034,11 +17378,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18065,11 +17405,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18096,11 +17432,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18127,11 +17459,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18158,11 +17486,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18301,11 +17625,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../RobotsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"dbccaf4f6d145e869d49bacc948b1a2b","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18332,11 +17652,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../ConveyorsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"e4001c545c485ca4a95f2f9384641c04","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18363,11 +17679,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../BuffersPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"d2fd36ac630a5f6dbf2804299206a033","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18394,11 +17706,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../SuppliesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"10e100ebd76658b1b9df464d933a4d9f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18425,11 +17733,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../StationsPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"02674de4ae8355fba39bd510388655f2","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18456,11 +17760,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../CameraPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"f53ee3afc70f5d0195d772b6065e54ba","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18487,11 +17787,7 @@ Children:
               - Name: VariableToModify
                 Type: BaseDataVariableType
                 DataType: VariablePointer
-                Children:
-                - Name: DynamicLink
-                  Type: DynamicLink
-                  DataType: NodePath
-                  Value: "../../../../../../MessagesPage/Visible@NodeId"
+                Value: {"IdType":2,"Id":"3b4f2f33c5995f6b8357cad669ecf05f","Namespace":7}
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Boolean
@@ -18660,6 +17956,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=7270727cbaef53059befa5692c5ccce4
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -18800,6 +18097,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=034b9ff353e85077b3a5ff81e8ca2048
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -18940,6 +18238,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"DEMO STOPPED"}
+        Id: g=e3a4776f7f865ba3b15260e5e89cb513
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -19080,6 +18379,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         Value: {"LocaleId":"en-US","Text":"No injected demo fault"}
+        Id: g=4b50ca5ff9fd5dda95535848fff21181
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color

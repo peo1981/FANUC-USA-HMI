@@ -9,3 +9,6 @@ Light and dark are separate UI instances; each retains its own demo state, so a 
 Transport configuration: two trays per index; three indexes between adjacent robot zones (two intermediate transit stops); six buffers, six slots each. A/B/C process basis remains subject to commissioning and validation. Demo actions do not implement machine interlocks.
 
 Verification: all YAML parses; sibling names unique; 184 Set targets resolve. Actual Optix runtime interaction and final layout PENDING user Emulator test. Rollback source is b7353de, dated prechange UI backup retained.
+
+## Rev07 Set pointer fix
+User runtime reported Method Set variable {Empty} not found. Relative DynamicLinks on 184 VariableToModify arguments replaced with explicit GUID NodeId values (Namespace 7), matching official Set serialization. Target nodes given stable deterministic GUIDs. This fixes the source binding representation; actual instance remapping and runtime behavior PENDING user test. First test DARK THEME, then ROBOTS, then AIR / TRAYS. Header REV07.
