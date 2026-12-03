@@ -238,7 +238,7 @@ Children:
   - Name: Caption
     Type: BaseDataVariableType
     DataType: String
-    Value: "FANUC USA - Animation Lab Rev03"
+    Value: "FANUC USA - Video Dashboard Rev04"
   - Name: Background
     Type: Rectangle
     Children:
@@ -265,11 +265,11 @@ Children:
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#0b1220"
+      Value: "#f3f6fa"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#0b1220"
+      Value: "#f3f6fa"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -295,51 +295,16 @@ Children:
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 78.0
+      Value: 76.0
       ModellingRule: Optional
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#111d30"
+      Value: "#ffffff"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#111d30"
-    - Name: BorderThickness
-      Type: BaseDataVariableType
-      DataType: Size
-      Value: 1.0
-  - Name: Accent
-    Type: Rectangle
-    Children:
-    - Name: LeftMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 28.0
-      ModellingRule: Optional
-    - Name: TopMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 22.0
-      ModellingRule: Optional
-    - Name: Width
-      Type: BaseVariableType
-      DataType: Size
-      Value: 5.0
-      ModellingRule: Optional
-    - Name: Height
-      Type: BaseVariableType
-      DataType: Size
-      Value: 32.0
-      ModellingRule: Optional
-    - Name: FillColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#f3c742"
-    - Name: BorderColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#f3c742"
+      Value: "#e0e6ef"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -350,22 +315,22 @@ Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 48.0
+      Value: 22.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 18.0
+      Value: 16.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 430.0
+      Value: 210.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 36.0
+      Value: 32.0
       ModellingRule: Optional
     - Name: Text
       Type: BaseDataVariableType
@@ -374,18 +339,333 @@ Children:
     - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#e9eef7"
+      Value: "#17263d"
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 28.0
-  - Name: Badge
+      Value: 25.0
+  - Name: SubBrand
     Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 886.0
+      Value: 22.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 49.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 18.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PACKAGING SYSTEM"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: StatusHead0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 253.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 15.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 21.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"SYSTEM"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: StatusText0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 253.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 39.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"DEMO"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#168a4f"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 14.0
+  - Name: StatusHead1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 463.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 15.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 21.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PLC"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: StatusText1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 463.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 39.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"NOT CONNECTED"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c48314"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 14.0
+  - Name: StatusHead2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 673.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 15.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 21.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOTS"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: StatusText2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 673.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 39.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"3 CONFIGURED"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#1878ee"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 14.0
+  - Name: StatusHead3
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 883.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 15.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 21.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"VIDEO"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: StatusText3
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 883.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 39.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 195.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PLACEHOLDER"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#1878ee"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 14.0
+  - Name: Revision
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 1140.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
@@ -395,32 +675,67 @@ Children:
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 370.0
+      Value: 110.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 30.0
+      Value: 26.0
       ModellingRule: Optional
     - Name: Text
       Type: BaseDataVariableType
       DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"ANIMATION LAB  /  REV03"}
+      Value: {"LocaleId":"en-US","Text":"REV04"}
     - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#f3c742"
+      Value: "#1878ee"
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 18.0
-  - Name: Intro
-    Type: Label
+      Value: 17.0
+  - Name: NavShadow
+    Type: Rectangle
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 32.0
+      Value: 16.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 96.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 158.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 684.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Nav
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 16.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
@@ -430,2241 +745,236 @@ Children:
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 750.0
+      Value: 158.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 38.0
+      Value: 684.0
       ModellingRule: Optional
-    - Name: Text
-      Type: BaseDataVariableType
-      DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"Independent component tests"}
-    - Name: TextColor
+    - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#e9eef7"
-    - Name: FontSize
-      Type: BaseDataVariableType
-      DataType: Size
-      Value: 26.0
-  - Name: Hint
-    Type: Label
-    Children:
-    - Name: LeftMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 32.0
-      ModellingRule: Optional
-    - Name: TopMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 139.0
-      ModellingRule: Optional
-    - Name: Width
-      Type: BaseVariableType
-      DataType: Size
-      Value: 730.0
-      ModellingRule: Optional
-    - Name: Height
-      Type: BaseVariableType
-      DataType: Size
-      Value: 28.0
-      ModellingRule: Optional
-    - Name: Text
-      Type: BaseDataVariableType
-      DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"Turn each switch ON to run its motion. OFF stops that test."}
-    - Name: TextColor
+      Value: "#ffffff"
+    - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#91a7c2"
-    - Name: FontSize
+      Value: "#dfe5ee"
+    - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
-      Value: 17.0
-  - Name: DemoOnly
-    Type: Label
-    Children:
-    - Name: LeftMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 32.0
-      ModellingRule: Optional
-    - Name: TopMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 179.0
-      ModellingRule: Optional
-    - Name: Width
-      Type: BaseVariableType
-      DataType: Size
-      Value: 760.0
-      ModellingRule: Optional
-    - Name: Height
-      Type: BaseVariableType
-      DataType: Size
-      Value: 28.0
-      ModellingRule: Optional
-    - Name: Text
-      Type: BaseDataVariableType
-      DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"DEMO ONLY - NO MACHINE CONNECTION"}
-    - Name: TextColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#f3c742"
-    - Name: FontSize
-      Type: BaseDataVariableType
-      DataType: Size
-      Value: 14.0
-  - Name: Overview
-    Type: Image
-    Children:
-    - Name: LeftMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 861.0
-      ModellingRule: Optional
-    - Name: TopMargin
-      Type: BaseVariableType
-      DataType: Size
-      Value: 77.0
-      ModellingRule: Optional
-    - Name: Width
-      Type: BaseVariableType
-      DataType: Size
-      Value: 372.0
-      ModellingRule: Optional
-    - Name: Height
-      Type: BaseVariableType
-      DataType: Size
-      Value: 166.0
-      ModellingRule: Optional
-    - Name: Path
-      Type: BaseDataVariableType
-      DataType: ResourceUri
-      Value: "ns=7;%PROJECTDIR%/res/animation_lab/overview.png"
-    - Name: FillMode
-      Type: BaseDataVariableType
-      DataType: FillModeEnum
-      Value: 0
-  - Name: Heartbeat
+      Value: 1.0
+  - Name: SelectedNav
     Type: Rectangle
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 804.0
+      Value: 24.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 104.0
+      Value: 112.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 14.0
+      Value: 142.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 14.0
+      Value: 43.0
       ModellingRule: Optional
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#51d5b0"
+      Value: "#e7f1ff"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#51d5b0"
+      Value: "#b6d4ff"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
       Value: 1.0
-    - Name: Opacity
-      Type: BaseVariableType
-      DataType: Float
-      Value: 100.0
-      ModellingRule: Optional
-    - Name: HeartbeatMotion
-      Type: SequentialAnimation
-      Children:
-      - Name: Running
-        Type: BaseDataVariableType
-        DataType: Boolean
-        Value: true
-      - Name: Loops
-        Type: BaseDataVariableType
-        DataType: Int32
-        Value: -1
-      - Name: Dim
-        Type: NumberAnimation
-        Children:
-        - Name: From
-          Type: BaseDataVariableType
-          DataType: Float
-          Value: 100.0
-        - Name: To
-          Type: BaseDataVariableType
-          DataType: Float
-          Value: 25.0
-        - Name: Duration
-          Type: BaseDataVariableType
-          DataType: Int32
-          Value: 700
-        - Name: Target
-          Type: NodePointer
-          DataType: NodeId
-          Children:
-          - Name: Kind
-            Type: PropertyType
-            DataType: NodeId
-            Value: "/Types/VariableTypes/BaseVariableType"
-          - Name: DynamicLink
-            Type: DynamicLink
-            DataType: NodePath
-            Value: "../../../Opacity@NodeId"
-        - Name: Running
-          Type: BaseDataVariableType
-          DataType: Boolean
-          Value: true
-      - Name: Bright
-        Type: NumberAnimation
-        Children:
-        - Name: From
-          Type: BaseDataVariableType
-          DataType: Float
-          Value: 25.0
-        - Name: To
-          Type: BaseDataVariableType
-          DataType: Float
-          Value: 100.0
-        - Name: Duration
-          Type: BaseDataVariableType
-          DataType: Int32
-          Value: 700
-        - Name: Target
-          Type: NodePointer
-          DataType: NodeId
-          Children:
-          - Name: Kind
-            Type: PropertyType
-            DataType: NodeId
-            Value: "/Types/VariableTypes/BaseVariableType"
-          - Name: DynamicLink
-            Type: DynamicLink
-            DataType: NodePath
-            Value: "../../../Opacity@NodeId"
-        - Name: Running
-          Type: BaseDataVariableType
-          DataType: Boolean
-          Value: true
-  - Name: HeartbeatLabel
+  - Name: NavText0
     Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 826.0
+      Value: 34.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 99.0
+      Value: 122.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 70.0
+      Value: 134.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 24.0
+      Value: 28.0
       ModellingRule: Optional
     - Name: Text
       Type: BaseDataVariableType
       DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"LIVE"}
+      Value: {"LocaleId":"en-US","Text":"OVERVIEW"}
     - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#51d5b0"
+      Value: "#1475eb"
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
       Value: 12.0
-  - Name: GripperTest
-    Type: Rectangle
+  - Name: NavText1
+    Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 32.0
+      Value: 34.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 239.0
+      Value: 182.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 596.0
+      Value: 134.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 242.0
+      Value: 28.0
       ModellingRule: Optional
-    - Name: FillColor
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOTS  01 / 02 / 03"}
+    - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#142238"
-    - Name: BorderColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#2b3b52"
-    - Name: BorderThickness
+      Value: "#46566e"
+    - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 1.0
-    - Name: Heading
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 14.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 370.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 30.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"01  GRIPPER"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#e9eef7"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 19.0
-    - Name: RunSwitch
-      Type: Switch
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 491.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 16.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 78.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 32.0
-        ModellingRule: Optional
-      - Name: Checked
-        Type: BaseDataVariableType
-        DataType: Boolean
-        Value: false
-    - Name: SwitchHint
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 484.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 51.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 100.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 22.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"RUN / STOP"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 11.0
-    - Name: Stage
-      Type: Panel
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 70.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 560.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 128.0
-        ModellingRule: Optional
-      - Name: PickSurface
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 100.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 109.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 340.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 9.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#2f4967"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#2f4967"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: TargetMark
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 259.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 114.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 24.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 4.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#f3c742"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#f3c742"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: Gripper
-        Type: Image
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 190.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 170.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 100.0
-          ModellingRule: Optional
-        - Name: Path
-          Type: BaseDataVariableType
-          DataType: ResourceUri
-          Value: "ns=7;%PROJECTDIR%/res/animation_lab/gripper.png"
-        - Name: FillMode
-          Type: BaseDataVariableType
-          DataType: FillModeEnum
-          Value: 0
-        - Name: Motion
-          Type: SequentialAnimation
-          Children:
-          - Name: Running
-            Type: BaseDataVariableType
-            DataType: Boolean
-            Value: false
-            Children:
-            - Name: DynamicLink
-              Type: DynamicLink
-              DataType: NodePath
-              Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow/GripperTest/RunSwitch/Checked"
-          - Name: Loops
-            Type: BaseDataVariableType
-            DataType: Int32
-            Value: -1
-          - Name: Forward
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 32.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 850
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../TopMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-          - Name: Return
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 32.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 850
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../TopMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-    - Name: Caption
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 20.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 205.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 520.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 26.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Vertical pick / place"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 15.0
-  - Name: ProductTest
-    Type: Rectangle
+      Value: 12.0
+  - Name: NavText2
+    Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 652.0
+      Value: 34.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 239.0
+      Value: 242.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 596.0
+      Value: 134.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 242.0
+      Value: 28.0
       ModellingRule: Optional
-    - Name: FillColor
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"CONVEYORS"}
+    - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#142238"
-    - Name: BorderColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#2b3b52"
-    - Name: BorderThickness
+      Value: "#46566e"
+    - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 1.0
-    - Name: Heading
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 14.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 370.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 30.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"02  PRODUCT BELT"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#e9eef7"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 19.0
-    - Name: RunSwitch
-      Type: Switch
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 491.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 16.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 78.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 32.0
-        ModellingRule: Optional
-      - Name: Checked
-        Type: BaseDataVariableType
-        DataType: Boolean
-        Value: false
-    - Name: SwitchHint
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 484.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 51.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 100.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 22.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"RUN / STOP"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 11.0
-    - Name: Stage
-      Type: Panel
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 70.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 560.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 128.0
-        ModellingRule: Optional
-      - Name: Belt
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 88.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 548.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 22.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#1759aa"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#1759aa"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: FrontRail
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 112.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 548.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 4.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#657b92"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#657b92"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark0
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 10.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark1
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 56.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark2
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 102.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark3
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 148.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark4
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 194.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark5
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 240.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark6
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 286.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark7
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 332.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark8
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 378.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark9
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 424.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark10
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 470.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: BeltMark11
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 516.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 91.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 15.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#3a7cc6"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: Product
-        Type: Image
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 26.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 124.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 82.0
-          ModellingRule: Optional
-        - Name: Path
-          Type: BaseDataVariableType
-          DataType: ResourceUri
-          Value: "ns=7;%PROJECTDIR%/res/animation_lab/product.png"
-        - Name: FillMode
-          Type: BaseDataVariableType
-          DataType: FillModeEnum
-          Value: 0
-        - Name: Motion
-          Type: SequentialAnimation
-          Children:
-          - Name: Running
-            Type: BaseDataVariableType
-            DataType: Boolean
-            Value: false
-            Children:
-            - Name: DynamicLink
-              Type: DynamicLink
-              DataType: NodePath
-              Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow/ProductTest/RunSwitch/Checked"
-          - Name: Loops
-            Type: BaseDataVariableType
-            DataType: Int32
-            Value: -1
-          - Name: Forward
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 418.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 2100
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-          - Name: Return
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 418.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 2100
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-    - Name: Caption
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 20.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 205.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 520.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 26.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Product travel"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 15.0
-  - Name: TrayTest
-    Type: Rectangle
+      Value: 12.0
+  - Name: NavText3
+    Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 32.0
+      Value: 34.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 499.0
+      Value: 302.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 596.0
+      Value: 134.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 242.0
+      Value: 28.0
       ModellingRule: Optional
-    - Name: FillColor
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"BUFFERS  6 x 6"}
+    - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#142238"
-    - Name: BorderColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#2b3b52"
-    - Name: BorderThickness
+      Value: "#46566e"
+    - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 1.0
-    - Name: Heading
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 14.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 370.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 30.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"03  TRAY INDEX"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#e9eef7"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 19.0
-    - Name: RunSwitch
-      Type: Switch
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 491.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 16.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 78.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 32.0
-        ModellingRule: Optional
-      - Name: Checked
-        Type: BaseDataVariableType
-        DataType: Boolean
-        Value: false
-    - Name: SwitchHint
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 484.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 51.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 100.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 22.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"RUN / STOP"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 11.0
-    - Name: Stage
-      Type: Panel
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 70.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 560.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 128.0
-        ModellingRule: Optional
-      - Name: Rail
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 100.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 548.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 13.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#314660"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#314660"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: RailHighlight
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 100.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 548.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 2.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#8ba5bd"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#8ba5bd"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: Tray
-        Type: Image
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 0.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 6.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 220.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 120.0
-          ModellingRule: Optional
-        - Name: Path
-          Type: BaseDataVariableType
-          DataType: ResourceUri
-          Value: "ns=7;%PROJECTDIR%/res/animation_lab/tray.png"
-        - Name: FillMode
-          Type: BaseDataVariableType
-          DataType: FillModeEnum
-          Value: 0
-        - Name: Motion
-          Type: SequentialAnimation
-          Children:
-          - Name: Running
-            Type: BaseDataVariableType
-            DataType: Boolean
-            Value: false
-            Children:
-            - Name: DynamicLink
-              Type: DynamicLink
-              DataType: NodePath
-              Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow/TrayTest/RunSwitch/Checked"
-          - Name: Loops
-            Type: BaseDataVariableType
-            DataType: Int32
-            Value: -1
-          - Name: Forward
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 318.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 1800
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-          - Name: Return
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 318.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 0.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 1800
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-    - Name: Caption
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 20.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 205.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 520.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 26.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Forward / return"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 15.0
-  - Name: BufferTest
-    Type: Rectangle
+      Value: 12.0
+  - Name: NavText4
+    Type: Label
     Children:
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 652.0
+      Value: 34.0
       ModellingRule: Optional
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 499.0
+      Value: 362.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 596.0
+      Value: 134.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
       DataType: Size
-      Value: 242.0
+      Value: 28.0
       ModellingRule: Optional
-    - Name: FillColor
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"MESSAGES"}
+    - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#142238"
-    - Name: BorderColor
-      Type: BaseDataVariableType
-      DataType: Color
-      Value: "#2b3b52"
-    - Name: BorderThickness
+      Value: "#46566e"
+    - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 1.0
-    - Name: Heading
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 14.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 370.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 30.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"04  BUFFER GATE"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#e9eef7"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 19.0
-    - Name: RunSwitch
-      Type: Switch
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 491.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 16.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 78.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 32.0
-        ModellingRule: Optional
-      - Name: Checked
-        Type: BaseDataVariableType
-        DataType: Boolean
-        Value: false
-    - Name: SwitchHint
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 484.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 51.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 100.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 22.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"RUN / STOP"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 11.0
-    - Name: Stage
-      Type: Panel
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 18.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 70.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 560.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 128.0
-        ModellingRule: Optional
-      - Name: GateRail
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 270.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 98.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 204.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 5.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#536b84"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#536b84"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-      - Name: SlidingPlate
-        Type: Rectangle
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 250.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 78.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 142.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 12.0
-          ModellingRule: Optional
-        - Name: FillColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#bbcbdc"
-        - Name: BorderColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#e1ebf4"
-        - Name: BorderThickness
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 1.0
-        - Name: PlateHighlight
-          Type: Rectangle
-          Children:
-          - Name: LeftMargin
-            Type: BaseVariableType
-            DataType: Size
-            Value: 0.0
-            ModellingRule: Optional
-          - Name: TopMargin
-            Type: BaseVariableType
-            DataType: Size
-            Value: 1.0
-            ModellingRule: Optional
-          - Name: Width
-            Type: BaseVariableType
-            DataType: Size
-            Value: 142.0
-            ModellingRule: Optional
-          - Name: Height
-            Type: BaseVariableType
-            DataType: Size
-            Value: 2.0
-            ModellingRule: Optional
-          - Name: FillColor
-            Type: BaseDataVariableType
-            DataType: Color
-            Value: "#f4f7fc"
-          - Name: BorderColor
-            Type: BaseDataVariableType
-            DataType: Color
-            Value: "#f4f7fc"
-          - Name: BorderThickness
-            Type: BaseDataVariableType
-            DataType: Size
-            Value: 1.0
-        - Name: Motion
-          Type: SequentialAnimation
-          Children:
-          - Name: Running
-            Type: BaseDataVariableType
-            DataType: Boolean
-            Value: false
-            Children:
-            - Name: DynamicLink
-              Type: DynamicLink
-              DataType: NodePath
-              Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow/BufferTest/RunSwitch/Checked"
-          - Name: Loops
-            Type: BaseDataVariableType
-            DataType: Int32
-            Value: -1
-          - Name: Forward
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 250.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 390.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 1200
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-          - Name: Return
-            Type: NumberAnimation
-            Children:
-            - Name: From
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 390.0
-            - Name: To
-              Type: BaseDataVariableType
-              DataType: Float
-              Value: 250.0
-            - Name: Duration
-              Type: BaseDataVariableType
-              DataType: Int32
-              Value: 1200
-            - Name: Target
-              Type: NodePointer
-              DataType: NodeId
-              Children:
-              - Name: Kind
-                Type: PropertyType
-                DataType: NodeId
-                Value: "/Types/VariableTypes/BaseVariableType"
-              - Name: DynamicLink
-                Type: DynamicLink
-                DataType: NodePath
-                Value: "../../../LeftMargin@NodeId"
-            - Name: Running
-              Type: BaseDataVariableType
-              DataType: Boolean
-              Value: true
-      - Name: Housing
-        Type: Image
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: 90.0
-          ModellingRule: Optional
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          Value: -2.0
-          ModellingRule: Optional
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          Value: 250.0
-          ModellingRule: Optional
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          Value: 150.0
-          ModellingRule: Optional
-        - Name: Path
-          Type: BaseDataVariableType
-          DataType: ResourceUri
-          Value: "ns=7;%PROJECTDIR%/res/animation_lab/gate.png"
-        - Name: FillMode
-          Type: BaseDataVariableType
-          DataType: FillModeEnum
-          Value: 0
-    - Name: Caption
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 20.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 205.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 520.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 26.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Sliding plate"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 15.0
-    - Name: ConceptNote
-      Type: Label
-      Children:
-      - Name: LeftMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 20.0
-        ModellingRule: Optional
-      - Name: TopMargin
-        Type: BaseVariableType
-        DataType: Size
-        Value: 179.0
-        ModellingRule: Optional
-      - Name: Width
-        Type: BaseVariableType
-        DataType: Size
-        Value: 400.0
-        ModellingRule: Optional
-      - Name: Height
-        Type: BaseVariableType
-        DataType: Size
-        Value: 22.0
-        ModellingRule: Optional
-      - Name: Text
-        Type: BaseDataVariableType
-        DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Housing is a visual concept"}
-      - Name: TextColor
-        Type: BaseDataVariableType
-        DataType: Color
-        Value: "#91a7c2"
-      - Name: FontSize
-        Type: BaseDataVariableType
-        DataType: Size
-        Value: 11.0
-  - Name: Footer
+      Value: 12.0
+  - Name: LocalDemo
     Type: Label
     Children:
     - Name: LeftMargin
@@ -2675,12 +985,12 @@ Children:
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
-      Value: 766.0
+      Value: 647.0
       ModellingRule: Optional
     - Name: Width
       Type: BaseVariableType
       DataType: Size
-      Value: 1216.0
+      Value: 135.0
       ModellingRule: Optional
     - Name: Height
       Type: BaseVariableType
@@ -2690,15 +1000,1963 @@ Children:
     - Name: Text
       Type: BaseDataVariableType
       DataType: LocalizedText
-      Value: {"LocaleId":"en-US","Text":"LOCAL DEMO   /   Native Optix animations   /   No PLC writes"}
+      Value: {"LocaleId":"en-US","Text":"LOCAL DEMO"}
     - Name: TextColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#91a7c2"
+      Value: "#c48314"
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
-      Value: 13.0
+      Value: 14.0
+  - Name: NoCommands
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 32.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 676.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 135.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"NO PLC WRITES"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: OverviewShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 96.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 754.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 492.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Overview
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 94.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 754.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 492.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: OverviewTitle
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 207.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 109.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 400.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 28.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"MACHINE OVERVIEW"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 18.0
+  - Name: VideoNote
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 207.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 143.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 710.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 21.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"TEMPORARY VIDEO / OTHER MACHINE"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: VideoPanel
+    Type: Panel
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 206.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 176.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 722.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 406.0
+      ModellingRule: Optional
+    - Name: Preview
+      Type: Video
+      Children:
+      - Name: LeftMargin
+        Type: BaseVariableType
+        DataType: Size
+        Value: 0.0
+        ModellingRule: Optional
+      - Name: TopMargin
+        Type: BaseVariableType
+        DataType: Size
+        Value: 0.0
+        ModellingRule: Optional
+      - Name: Width
+        Type: BaseVariableType
+        DataType: Size
+        Value: 722.0
+        ModellingRule: Optional
+      - Name: Height
+        Type: BaseVariableType
+        DataType: Size
+        Value: 406.0
+        ModellingRule: Optional
+      - Name: Path
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=7;%PROJECTDIR%/Video/kling_20260517_VIDEO_Image1Indu_5430_0.mp4"
+        ModellingRule: Optional
+      - Name: AutoPlay
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+        ModellingRule: Optional
+      - Name: Muted
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+        ModellingRule: Optional
+      - Name: Loops
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: -1
+        ModellingRule: Optional
+      - Class: Reference
+        Target: ns=2;i=379
+        Direction: Forward
+      - Class: Reference
+        Target: ns=2;i=381
+        Direction: Forward
+      - Class: Reference
+        Target: ns=2;i=383
+        Direction: Forward
+  - Name: ControlShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 960.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 96.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 304.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 492.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Control
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 960.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 94.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 304.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 492.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: ControlTitle
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 109.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 28.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"LINE CONTROL"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 18.0
+  - Name: ControlKey0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 155.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 18.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"MODE"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: ControlValue0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 174.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"LOCAL PREVIEW"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: ControlKey1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 203.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 18.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"RECIPE"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: ControlValue1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 222.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"12 ROLLS / 2 x 6"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: ControlKey2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 251.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 18.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOTS"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: ControlValue2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 270.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"3 DELTA ROBOTS"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: ControlKey3
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 299.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 18.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"CONVEYORS"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: ControlValue3
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 318.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PRODUCT + TRAYS"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: RunShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 370.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Run
+    Type: Button
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 367.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PLAY PREVIEW"}
+    - Name: BackgroundColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#2aaa44"
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 17.0
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#2aaa44"
+    - Name: CornerRadius
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 8.0
+    - Name: MouseClickEventHandler1
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Type: BaseObjectType
+          Children:
+          - Name: ns=3;ObjectPointer
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VideoPanel/Preview@NodeId"
+              Children:
+              - Name: Mode
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=3;Method
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Play"
+          - Name: InputArguments
+            Type: BaseObjectType
+      - Name: EventArguments
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Type: PropertyType
+          DataType: UInt16
+  - Name: PauseShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 433.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Pause
+    Type: Button
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 430.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PAUSE PREVIEW"}
+    - Name: BackgroundColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e9a415"
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 17.0
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e9a415"
+    - Name: CornerRadius
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 8.0
+    - Name: MouseClickEventHandler1
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Type: BaseObjectType
+          Children:
+          - Name: ns=3;ObjectPointer
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VideoPanel/Preview@NodeId"
+              Children:
+              - Name: Mode
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=3;Method
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Pause"
+          - Name: InputArguments
+            Type: BaseObjectType
+      - Name: EventArguments
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Type: PropertyType
+          DataType: UInt16
+  - Name: StopShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 496.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#c4ccda"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Stop
+    Type: Button
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 493.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 53.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"STOP / RESTART POSITION"}
+    - Name: BackgroundColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#197bed"
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 17.0
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#197bed"
+    - Name: CornerRadius
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 8.0
+    - Name: MouseClickEventHandler1
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Type: BaseObjectType
+          Children:
+          - Name: ns=3;ObjectPointer
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VideoPanel/Preview@NodeId"
+              Children:
+              - Name: Mode
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=3;Method
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Stop"
+          - Name: InputArguments
+            Type: BaseObjectType
+      - Name: EventArguments
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Type: PropertyType
+          DataType: UInt16
+  - Name: ControlsNote
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 556.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 264.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 20.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Controls affect video only"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: RobotCard0Shadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 605.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotCard0
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 603.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotName0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 204.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 615.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOT 01"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 16.0
+  - Name: RobotState0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 204.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 645.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"NO LIVE DATA"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#1878ee"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: BufferConfig0
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 204.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 679.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"BUFFER A: 6  /  BUFFER B: 6"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: RobotCard1Shadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 442.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 605.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotCard1
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 442.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 603.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotName1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 456.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 615.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOT 02"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 16.0
+  - Name: RobotState1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 456.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 645.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"NO LIVE DATA"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#1878ee"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: BufferConfig1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 456.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 679.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"BUFFER A: 6  /  BUFFER B: 6"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: RobotCard2Shadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 694.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 605.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotCard2
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 694.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 603.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 238.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 114.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: RobotName2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 708.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 615.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ROBOT 03"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 16.0
+  - Name: RobotState2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 708.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 645.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 24.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"NO LIVE DATA"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#1878ee"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 15.0
+  - Name: BufferConfig2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 708.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 679.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 210.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"BUFFER A: 6  /  BUFFER B: 6"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#78869c"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 11.0
+  - Name: MessagesShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 960.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 605.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 304.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 175.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Messages
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 960.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 603.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 304.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 175.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: MessageTitle
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 617.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 265.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 25.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"INFORMATION"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 17.0
+  - Name: Message1
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 653.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 267.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 25.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Video is an illustrative placeholder."}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 12.0
+  - Name: Message2
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 683.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 267.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 25.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PLC and safety states are unknown."}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 12.0
+  - Name: Message3
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 980.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 713.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 267.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 25.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"No machine commands are configured."}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#17263d"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 12.0
+  - Name: TransportShadow
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 735.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 754.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 45.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#e3e8f0"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: Transport
+    Type: Rectangle
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 190.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 733.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 754.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 45.0
+      ModellingRule: Optional
+    - Name: FillColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#ffffff"
+    - Name: BorderColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#dfe5ee"
+    - Name: BorderThickness
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 1.0
+  - Name: TransportText
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 205.0
+      ModellingRule: Optional
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 745.0
+      ModellingRule: Optional
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 724.0
+      ModellingRule: Optional
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 23.0
+      ModellingRule: Optional
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"PRODUCT CONVEYOR   |   TRAY INDEX   |   6 BUFFERS   |   NO LIVE CONNECTION"}
+    - Name: TextColor
+      Type: BaseDataVariableType
+      DataType: Color
+      Value: "#53657f"
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 12.0
   - Name: OriginalUserSketch
     Type: Panel
     Children:
