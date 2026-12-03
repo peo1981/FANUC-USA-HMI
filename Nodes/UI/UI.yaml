@@ -393,7 +393,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"DESKTOP 1.7 / VIDEO FIX 01"}
+        Value: {"LocaleId":"en-US","Text":"DESKTOP 1.7 / iRVision VIEW 02"}
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -5467,385 +5467,206 @@ Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 22.0
+          ModellingRule: Optional
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 18.0
+          ModellingRule: Optional
         - Name: Width
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 710.0
+          ModellingRule: Optional
         - Name: Height
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 35.0
+          ModellingRule: Optional
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"IP CAMERA / LIVE VIEW"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#17263d"
+          Value: {"LocaleId":"en-US","Text":"iRVision / PRODUCT CAMERA"}
         - Name: FontSize
           Type: BaseDataVariableType
           DataType: Size
           Value: 22.0
-      - Name: Key0
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 24.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 75.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 320.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CONNECTION"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#78869c"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val0
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 75.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"NOT CONFIGURED"}
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#17263d"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key1
+      - Name: Description
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 24.0
+          ModellingRule: Optional
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 62.0
           ModellingRule: Optional
-          Value: 123.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 700.0
           ModellingRule: Optional
-          Value: 320.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 30.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CAMERA URL"}
+          Value: {"LocaleId":"en-US","Text":"Second view: product conveyor inspection images"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 15.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#78869c"
-        - Name: FontSize
-          Type: BaseDataVariableType
+      - Name: CameraPlaceholder
+        Type: Rectangle
+        Children:
+        - Name: LeftMargin
+          Type: BaseVariableType
           DataType: Size
-          Value: 14.0
-      - Name: Val1
+          Value: 24.0
+          ModellingRule: Optional
+        - Name: TopMargin
+          Type: BaseVariableType
+          DataType: Size
+          Value: 110.0
+          ModellingRule: Optional
+        - Name: Width
+          Type: BaseVariableType
+          DataType: Size
+          Value: 706.0
+          ModellingRule: Optional
+        - Name: Height
+          Type: BaseVariableType
+          DataType: Size
+          Value: 305.0
+          ModellingRule: Optional
+        - Name: FillColor
+          Type: BaseDataVariableType
+          DataType: Color
+          Value: "#0b1424"
+        - Name: BorderColor
+          Type: BaseDataVariableType
+          DataType: Color
+          Value: "#304158"
+      - Name: PlaceholderTitle
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 65.0
           ModellingRule: Optional
-          Value: 346.0
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 205.0
           ModellingRule: Optional
-          Value: 123.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 625.0
           ModellingRule: Optional
-          Value: 380.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 40.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"NOT PROVIDED"}
+          Value: {"LocaleId":"en-US","Text":"CAMERA SOURCE NOT CONNECTED"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 22.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
-          Value: "#17263d"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key2
+          Value: "#9bb0cb"
+      - Name: PlaceholderText
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 65.0
           ModellingRule: Optional
-          Value: 24.0
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 253.0
           ModellingRule: Optional
-          Value: 171.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 625.0
           ModellingRule: Optional
-          Value: 320.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 36.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"STREAM FORMAT"}
+          Value: {"LocaleId":"en-US","Text":"Waiting for FANUC camera access details / placeholder only"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 14.0
+        - Name: TextColor
+          Type: BaseDataVariableType
+          DataType: Color
+          Value: "#9bb0cb"
+      - Name: Footer
+        Type: Label
+        Children:
+        - Name: LeftMargin
+          Type: BaseVariableType
+          DataType: Size
+          Value: 24.0
+          ModellingRule: Optional
+        - Name: TopMargin
+          Type: BaseVariableType
+          DataType: Size
+          Value: 442.0
+          ModellingRule: Optional
+        - Name: Width
+          Type: BaseVariableType
+          DataType: Size
+          Value: 705.0
+          ModellingRule: Optional
+        - Name: Height
+          Type: BaseVariableType
+          DataType: Size
+          Value: 30.0
+          ModellingRule: Optional
+        - Name: Text
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"LocaleId":"en-US","Text":"Overview = robot video     |     iRVision = product camera view"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 14.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#78869c"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val2
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 171.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"UNKNOWN: RTSP / MJPEG / HLS"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#17263d"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key3
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 24.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 219.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 320.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CLOUD EMULATOR"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#78869c"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val3
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 219.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"WEBBROWSER CONTROL LIMITED"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#17263d"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key4
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 24.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 267.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 320.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"DESKTOP TEST"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#78869c"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val4
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 267.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"REQUIRED BEFORE INTEGRATION"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#17263d"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
     - Name: MessagesPage
       Type: Panel
       Children:
@@ -6497,6 +6318,33 @@ Children:
                 Type: BaseDataVariableType
                 DataType: UInt32
                 ValueRank: ScalarOrOneDimension
+          - Name: VideoPlay
+            Type: BaseObjectType
+            Children:
+            - Name: ns=3;ObjectPointer
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../DesktopVideo@NodeId"
+                Children:
+                - Name: Mode
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=3;Method
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Play"
+            - Name: InputArguments
+              Type: BaseObjectType
         - Name: EventArguments
           Type: MouseClickEvent
           Children:
@@ -8276,7 +8124,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         ModellingRule: Optional
-        Value: {"LocaleId":"en-US","Text":"CAMERA"}
+        Value: {"LocaleId":"en-US","Text":"iRVision"}
       - Name: FontSize
         Type: BaseDataVariableType
         DataType: Size
@@ -8525,6 +8373,33 @@ Children:
                 Type: BaseDataVariableType
                 DataType: UInt32
                 ValueRank: ScalarOrOneDimension
+          - Name: VideoStop
+            Type: BaseObjectType
+            Children:
+            - Name: ns=3;ObjectPointer
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../DesktopVideo@NodeId"
+                Children:
+                - Name: Mode
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=3;Method
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Stop"
+            - Name: InputArguments
+              Type: BaseObjectType
         - Name: EventArguments
           Type: MouseClickEvent
           Children:
@@ -12128,7 +12003,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"DESKTOP 1.7 / VIDEO FIX 01"}
+        Value: {"LocaleId":"en-US","Text":"DESKTOP 1.7 / iRVision VIEW 02"}
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
@@ -17202,385 +17077,206 @@ Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 22.0
+          ModellingRule: Optional
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 18.0
+          ModellingRule: Optional
         - Name: Width
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 710.0
+          ModellingRule: Optional
         - Name: Height
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 35.0
+          ModellingRule: Optional
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"IP CAMERA / LIVE VIEW"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#e5edf8"
+          Value: {"LocaleId":"en-US","Text":"iRVision / PRODUCT CAMERA"}
         - Name: FontSize
           Type: BaseDataVariableType
           DataType: Size
           Value: 22.0
-      - Name: Key0
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 24.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 75.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 320.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CONNECTION"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#9bb0cb"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val0
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 75.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"NOT CONFIGURED"}
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#e5edf8"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key1
+      - Name: Description
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
           Value: 24.0
+          ModellingRule: Optional
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 62.0
           ModellingRule: Optional
-          Value: 123.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 700.0
           ModellingRule: Optional
-          Value: 320.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 30.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CAMERA URL"}
+          Value: {"LocaleId":"en-US","Text":"Second view: product conveyor inspection images"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 15.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#9bb0cb"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val1
-        Type: Label
+      - Name: CameraPlaceholder
+        Type: Rectangle
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 24.0
           ModellingRule: Optional
-          Value: 346.0
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 110.0
           ModellingRule: Optional
-          Value: 123.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 706.0
           ModellingRule: Optional
-          Value: 380.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 305.0
           ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"NOT PROVIDED"}
-        - Name: TextColor
+        - Name: FillColor
           Type: BaseDataVariableType
           DataType: Color
-          Value: "#e5edf8"
-        - Name: FontSize
+          Value: "#0b1424"
+        - Name: BorderColor
           Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key2
+          DataType: Color
+          Value: "#304158"
+      - Name: PlaceholderTitle
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 65.0
           ModellingRule: Optional
-          Value: 24.0
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 205.0
           ModellingRule: Optional
-          Value: 171.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 625.0
           ModellingRule: Optional
-          Value: 320.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 40.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"STREAM FORMAT"}
+          Value: {"LocaleId":"en-US","Text":"CAMERA SOURCE NOT CONNECTED"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 22.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#9bb0cb"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val2
+      - Name: PlaceholderText
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 65.0
           ModellingRule: Optional
-          Value: 346.0
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 253.0
           ModellingRule: Optional
-          Value: 171.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 625.0
           ModellingRule: Optional
-          Value: 380.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 36.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"UNKNOWN: RTSP / MJPEG / HLS"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#e5edf8"
+          Value: {"LocaleId":"en-US","Text":"Waiting for FANUC camera access details / placeholder only"}
         - Name: FontSize
           Type: BaseDataVariableType
           DataType: Size
           Value: 14.0
-      - Name: Key3
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 24.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 219.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 320.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"CLOUD EMULATOR"}
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#9bb0cb"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val3
+      - Name: Footer
         Type: Label
         Children:
         - Name: LeftMargin
           Type: BaseVariableType
           DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 219.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"WEBBROWSER CONTROL LIMITED"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#e5edf8"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Key4
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
           Value: 24.0
+          ModellingRule: Optional
         - Name: TopMargin
           Type: BaseVariableType
           DataType: Size
+          Value: 442.0
           ModellingRule: Optional
-          Value: 267.0
         - Name: Width
           Type: BaseVariableType
           DataType: Size
+          Value: 705.0
           ModellingRule: Optional
-          Value: 320.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
+          Value: 30.0
           ModellingRule: Optional
-          Value: 28.0
         - Name: Text
           Type: BaseDataVariableType
           DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"DESKTOP TEST"}
+          Value: {"LocaleId":"en-US","Text":"Overview = robot video     |     iRVision = product camera view"}
+        - Name: FontSize
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 14.0
         - Name: TextColor
           Type: BaseDataVariableType
           DataType: Color
           Value: "#9bb0cb"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
-      - Name: Val4
-        Type: Label
-        Children:
-        - Name: LeftMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 346.0
-        - Name: TopMargin
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 267.0
-        - Name: Width
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 380.0
-        - Name: Height
-          Type: BaseVariableType
-          DataType: Size
-          ModellingRule: Optional
-          Value: 28.0
-        - Name: Text
-          Type: BaseDataVariableType
-          DataType: LocalizedText
-          Value: {"LocaleId":"en-US","Text":"REQUIRED BEFORE INTEGRATION"}
-        - Name: TextColor
-          Type: BaseDataVariableType
-          DataType: Color
-          Value: "#e5edf8"
-        - Name: FontSize
-          Type: BaseDataVariableType
-          DataType: Size
-          Value: 14.0
     - Name: MessagesPage
       Type: Panel
       Children:
@@ -18232,6 +17928,33 @@ Children:
                 Type: BaseDataVariableType
                 DataType: UInt32
                 ValueRank: ScalarOrOneDimension
+          - Name: VideoPlay
+            Type: BaseObjectType
+            Children:
+            - Name: ns=3;ObjectPointer
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../DesktopVideo@NodeId"
+                Children:
+                - Name: Mode
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=3;Method
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Play"
+            - Name: InputArguments
+              Type: BaseObjectType
         - Name: EventArguments
           Type: MouseClickEvent
           Children:
@@ -20011,7 +19734,7 @@ Children:
         Type: BaseDataVariableType
         DataType: LocalizedText
         ModellingRule: Optional
-        Value: {"LocaleId":"en-US","Text":"CAMERA"}
+        Value: {"LocaleId":"en-US","Text":"iRVision"}
       - Name: FontSize
         Type: BaseDataVariableType
         DataType: Size
@@ -20260,6 +19983,33 @@ Children:
                 Type: BaseDataVariableType
                 DataType: UInt32
                 ValueRank: ScalarOrOneDimension
+          - Name: VideoStop
+            Type: BaseObjectType
+            Children:
+            - Name: ns=3;ObjectPointer
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../DesktopVideo@NodeId"
+                Children:
+                - Name: Mode
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=3;Method
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Stop"
+            - Name: InputArguments
+              Type: BaseObjectType
         - Name: EventArguments
           Type: MouseClickEvent
           Children:

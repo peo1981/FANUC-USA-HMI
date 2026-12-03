@@ -30,3 +30,6 @@ Media is local at ProjectFiles/Video/kling_20260517_VIDEO_Image1Indu_5430_0.mp4.
 
 ## Desktop1.7 Video Fix01
 User runtime49 reported no behaviour/observer for Play/Stop on MainWindow/Light/DesktopVideo. Four native method ObjectPointer values changed from static type GUID to runtime-relative DynamicLink (Mode2), matching official video-control pattern. Autoplay true, muted loop. Static MachineIllustration and running-marker overlay removed. This is source fix, actual media decode and runtime pointer resolution remain PENDING. Header DESKTOP1.7 / VIDEO FIX01. Studio-normalized files preserved with a dated full ZIP backup before change.
+
+## iRVision View02
+Latest user request supersedes right-side thumbnail/pop-up plan. Left menu iRVision switches the same central region to a clearly labelled camera placeholder; Overview returns to robot illustration video. Camera navigation requests Stop on robot video; Overview requests Play. No second stream URL/video known or configured. Both themes updated; existing page visibility bindings preserved. Runtime navigation/media retest PENDING.
