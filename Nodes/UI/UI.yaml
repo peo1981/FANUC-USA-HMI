@@ -215,7 +215,7 @@ Children:
   - Name: StartingUser
     Type: NodePointer
     DataType: NodeId
-    Value: /Objects/Users/Anonymous
+    Value: /Objects/FANUC_USA_HMI_Test_Rev00/Security/Users/DemoOperator
     Children:
     - Name: Kind
       Type: PropertyType
