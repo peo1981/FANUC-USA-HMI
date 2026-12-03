@@ -16,30 +16,30 @@ Children:
       - Name: Color
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#0fafff'
+        Value: "#0fafff"
       - Name: BorderColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#075982'
+        Value: "#075982"
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#ffffff'
+        Value: "#ffffff"
     - Name: BorderedRectangular
       Type: ButtonStyle
       Children:
       - Name: Color
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#0fafff'
+        Value: "#0fafff"
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#ffffff'
+        Value: "#ffffff"
       - Name: BorderColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#e4e4e4'
+        Value: "#e4e4e4"
       - Name: BorderWidth
         Type: BaseDataVariableType
         DataType: Size
@@ -50,15 +50,15 @@ Children:
       - Name: Color
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#0fafff'
+        Value: "#0fafff"
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#ffffff'
+        Value: "#ffffff"
       - Name: BorderColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#e4e4e4'
+        Value: "#e4e4e4"
       - Name: BorderWidth
         Type: BaseDataVariableType
         DataType: Size
@@ -73,15 +73,15 @@ Children:
       - Name: Color
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#eb001b'
+        Value: "#eb001b"
       - Name: TextColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#ffffff'
+        Value: "#ffffff"
       - Name: BorderColor
         Type: BaseDataVariableType
         DataType: Color
-        Value: '#f8e71c'
+        Value: "#f8e71c"
       - Name: BorderWidth
         Type: BaseDataVariableType
         DataType: Size
@@ -197,30 +197,30 @@ Children:
   - Name: StartWindow
     Type: NodePointer
     DataType: NodeId
-    Value: /Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow
+    Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/MainWindow"
     Children:
     - Name: Kind
       Type: PropertyType
       DataType: NodeId
-      Value: /Types/ObjectTypes/BaseObjectType/BaseUIObject/Window
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Window"
   - Name: StyleSheet
     Type: NodePointer
     DataType: NodeId
-    Value: /Objects/FANUC_USA_HMI_Test_Rev00/UI/DefaultStyleSheet
+    Value: "/Objects/FANUC_USA_HMI_Test_Rev00/UI/DefaultStyleSheet"
     Children:
     - Name: Kind
       Type: PropertyType
       DataType: NodeId
-      Value: /Types/ObjectTypes/BaseObjectType/StyleSheet
+      Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
   - Name: StartingUser
     Type: NodePointer
     DataType: NodeId
-    Value: /Objects/FANUC_USA_HMI_Test_Rev00/Security/Users/DemoOperator
+    Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Security/Users/DemoOperator"
     Children:
     - Name: Kind
       Type: PropertyType
       DataType: NodeId
-      Value: /Types/ObjectTypes/BaseObjectType/UserType
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
   - Name: Sessions
     Type: BaseObjectType
 - Name: MainWindow
@@ -244,7 +244,7 @@ Children:
     - Name: DynamicLink
       Type: DynamicLink
       DataType: NodePath
-      Value: /Objects/FANUC_USA_HMI_Test_Rev00@BrowseName
+      Value: "/Objects/FANUC_USA_HMI_Test_Rev00@BrowseName"
   - Name: Background
     Type: Rectangle
     Children:
@@ -272,12 +272,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#0b1220'
+      Value: "#0b1220"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#0b1220'
+      Value: "#0b1220"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -310,12 +310,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#111d30'
+      Value: "#111d30"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#111d30'
+      Value: "#111d30"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -348,12 +348,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -386,9 +386,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: FANUC USA
+      Value: {"LocaleId":"en-US","Text":"FANUC USA"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -398,7 +396,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: Subtitle
     Type: Label
     Children:
@@ -426,9 +424,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: PACKAGING LINE  /  ROBOT CELL 01
+      Value: {"LocaleId":"en-US","Text":"PACKAGING LINE  /  ROBOT CELL 01"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -438,7 +434,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: DemoBadge
     Type: Rectangle
     Children:
@@ -466,12 +462,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3a3020'
+      Value: "#3a3020"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3a3020'
+      Value: "#3a3020"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -504,9 +500,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: DEMO  /  PLC NOT CONNECTED
+      Value: {"LocaleId":"en-US","Text":"DEMO  /  PLC NOT CONNECTED"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -516,7 +510,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
   - Name: PageTitle
     Type: Label
     Children:
@@ -544,9 +538,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Robot & buffer preview
+      Value: {"LocaleId":"en-US","Text":"Robot & buffer preview"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -556,7 +548,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: PageHint
     Type: Label
     Children:
@@ -584,9 +576,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Native Optix objects. Local simulation only.
+      Value: {"LocaleId":"en-US","Text":"Native Optix objects. Local simulation only."}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -596,7 +586,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: CellCard
     Type: Rectangle
     Children:
@@ -624,12 +614,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#142238'
+      Value: "#142238"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#2b3b52'
+      Value: "#2b3b52"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -662,9 +652,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: 01   DELTA ROBOT
+      Value: {"LocaleId":"en-US","Text":"01   DELTA ROBOT"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -674,7 +662,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: ReadyStatus
     Type: Label
     Children:
@@ -702,9 +690,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: MOCK DATA
+      Value: {"LocaleId":"en-US","Text":"MOCK DATA"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -714,7 +700,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: RunStatus
     Type: Label
     Children:
@@ -742,9 +728,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: MOCK RUNNING
+      Value: {"LocaleId":"en-US","Text":"MOCK RUNNING"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -754,7 +738,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: Visible
       Type: BaseDataVariableType
       DataType: Boolean
@@ -764,7 +748,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled"
   - Name: RobotBase
     Type: Rectangle
     Children:
@@ -792,12 +776,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -830,12 +814,12 @@ Children:
       Type: BaseDataVariableType
       DataType: String
       ModellingRule: Optional
-      Value: M 0.0 0.0 L 68.0 66.0 L 141.0 111.0
+      Value: "M 0.0 0.0 L 68.0 66.0 L 141.0 111.0"
     - Name: LineColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: LineThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -868,12 +852,12 @@ Children:
       Type: BaseDataVariableType
       DataType: String
       ModellingRule: Optional
-      Value: M 140.0 0.0 L 74.0 66.0 L 0.0 111.0
+      Value: "M 140.0 0.0 L 74.0 66.0 L 0.0 111.0"
     - Name: LineColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: LineThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -906,12 +890,12 @@ Children:
       Type: BaseDataVariableType
       DataType: String
       ModellingRule: Optional
-      Value: M 0.0 0.0 L 0.0 102.0
+      Value: "M 0.0 0.0 L 0.0 102.0"
     - Name: LineColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#617b9b'
+      Value: "#617b9b"
     - Name: LineThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -944,12 +928,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -982,12 +966,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1020,12 +1004,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#cad7e8'
+      Value: "#cad7e8"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1058,12 +1042,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1096,12 +1080,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1134,12 +1118,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1172,12 +1156,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1210,12 +1194,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1248,12 +1232,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1286,12 +1270,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1324,12 +1308,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1362,12 +1346,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1400,12 +1384,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1438,12 +1422,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1476,12 +1460,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1514,12 +1498,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1552,12 +1536,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1590,12 +1574,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1628,12 +1612,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1667,12 +1651,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1684,7 +1668,7 @@ Children:
       - Name: Target
         Type: NodePointer
         DataType: NodeId
-        Value: g=c0181bf0c3c54f369005f6615a3fd939
+        Value: "g=c0181bf0c3c54f369005f6615a3fd939"
       - Name: From
         Type: BaseDataVariableType
         DataType: Float
@@ -1714,7 +1698,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled
+          Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled"
   - Name: MotionNote
     Type: Label
     Children:
@@ -1742,9 +1726,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Illustrative motion - not actual robot position
+      Value: {"LocaleId":"en-US","Text":"Illustrative motion - not actual robot position"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -1754,7 +1736,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: BufferCard
     Type: Rectangle
     Children:
@@ -1782,12 +1764,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#142238'
+      Value: "#142238"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#2b3b52'
+      Value: "#2b3b52"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1820,9 +1802,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: INTERMEDIATE BUFFERS
+      Value: {"LocaleId":"en-US","Text":"INTERMEDIATE BUFFERS"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -1832,7 +1812,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: BufferName1
     Type: Label
     Children:
@@ -1860,9 +1840,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: BUFFER 01
+      Value: {"LocaleId":"en-US","Text":"BUFFER 01"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -1872,7 +1850,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: Capacity1
     Type: Label
     Children:
@@ -1900,9 +1878,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: 6 SLOTS
+      Value: {"LocaleId":"en-US","Text":"6 SLOTS"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -1912,7 +1888,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: B1Slot0
     Type: Rectangle
     Children:
@@ -1940,12 +1916,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1978,12 +1954,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -1998,7 +1974,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: B1Slot1
     Type: Rectangle
     Children:
@@ -2026,12 +2002,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2064,12 +2040,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2084,7 +2060,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: B1Slot2
     Type: Rectangle
     Children:
@@ -2112,12 +2088,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2150,12 +2126,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2170,7 +2146,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: B1Slot3
     Type: Rectangle
     Children:
@@ -2198,12 +2174,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2236,12 +2212,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2256,7 +2232,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: B1Slot4
     Type: Rectangle
     Children:
@@ -2284,12 +2260,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2322,12 +2298,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2342,7 +2318,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: B1Slot5
     Type: Rectangle
     Children:
@@ -2370,12 +2346,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2408,12 +2384,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2428,7 +2404,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
   - Name: BufferHint1
     Type: Label
     Children:
@@ -2456,9 +2432,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Local mock fill state
+      Value: {"LocaleId":"en-US","Text":"Local mock fill state"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -2468,7 +2442,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: BufferName2
     Type: Label
     Children:
@@ -2496,9 +2470,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: BUFFER 02
+      Value: {"LocaleId":"en-US","Text":"BUFFER 02"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -2508,7 +2480,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: Capacity2
     Type: Label
     Children:
@@ -2536,9 +2508,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: 6 SLOTS
+      Value: {"LocaleId":"en-US","Text":"6 SLOTS"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -2548,7 +2518,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: B2Slot0
     Type: Rectangle
     Children:
@@ -2576,12 +2546,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2614,12 +2584,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2634,7 +2604,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: B2Slot1
     Type: Rectangle
     Children:
@@ -2662,12 +2632,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2700,12 +2670,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2720,7 +2690,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: B2Slot2
     Type: Rectangle
     Children:
@@ -2748,12 +2718,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2786,12 +2756,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2806,7 +2776,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: B2Slot3
     Type: Rectangle
     Children:
@@ -2834,12 +2804,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2872,12 +2842,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2892,7 +2862,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: B2Slot4
     Type: Rectangle
     Children:
@@ -2920,12 +2890,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2958,12 +2928,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -2978,7 +2948,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: B2Slot5
     Type: Rectangle
     Children:
@@ -3006,12 +2976,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#23344a'
+      Value: "#23344a"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#3c526c'
+      Value: "#3c526c"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -3044,12 +3014,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#51d5b0'
+      Value: "#51d5b0"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -3064,7 +3034,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
   - Name: BufferHint2
     Type: Label
     Children:
@@ -3092,9 +3062,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Local mock fill state
+      Value: {"LocaleId":"en-US","Text":"Local mock fill state"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3104,7 +3072,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: ControlsCard
     Type: Rectangle
     Children:
@@ -3132,12 +3100,12 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#142238'
+      Value: "#142238"
     - Name: BorderColor
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#2b3b52'
+      Value: "#2b3b52"
     - Name: BorderThickness
       Type: BaseDataVariableType
       DataType: Size
@@ -3170,9 +3138,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: SIMULATION
+      Value: {"LocaleId":"en-US","Text":"SIMULATION"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3182,7 +3148,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#f3c742'
+      Value: "#f3c742"
   - Name: MotionSwitch
     Type: Switch
     Children:
@@ -3215,7 +3181,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/MotionEnabled"
         Children:
         - Name: Mode
           Type: BaseDataVariableType
@@ -3249,9 +3215,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Belt motion
+      Value: {"LocaleId":"en-US","Text":"Belt motion"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3261,7 +3225,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: B1Switch
     Type: Switch
     Children:
@@ -3294,7 +3258,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer1Filled"
         Children:
         - Name: Mode
           Type: BaseDataVariableType
@@ -3328,9 +3292,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Buffer 01 full
+      Value: {"LocaleId":"en-US","Text":"Buffer 01 full"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3340,7 +3302,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: B2Switch
     Type: Switch
     Children:
@@ -3373,7 +3335,7 @@ Children:
       - Name: DynamicLink
         Type: DynamicLink
         DataType: NodePath
-        Value: /Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled
+        Value: "/Objects/FANUC_USA_HMI_Test_Rev00/Model/Demo/Buffer2Filled"
         Children:
         - Name: Mode
           Type: BaseDataVariableType
@@ -3407,9 +3369,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: Buffer 02 full
+      Value: {"LocaleId":"en-US","Text":"Buffer 02 full"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3419,7 +3379,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#e9eef7'
+      Value: "#e9eef7"
   - Name: Footer
     Type: Label
     Children:
@@ -3447,9 +3407,7 @@ Children:
       Type: BaseDataVariableType
       DataType: LocalizedText
       ModellingRule: Optional
-      Value:
-        LocaleId: en-US
-        Text: UI TEST  /  REV00  /  1280 x 800
+      Value: {"LocaleId":"en-US","Text":"UI TEST  /  REV00  /  1280 x 800"}
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
@@ -3459,7 +3417,7 @@ Children:
       Type: BaseDataVariableType
       DataType: Color
       ModellingRule: Optional
-      Value: '#91a7c2'
+      Value: "#91a7c2"
   - Name: OriginalUserSketch
     Type: Panel
     Children:
@@ -3495,12 +3453,12 @@ Children:
         Type: BaseDataVariableType
         DataType: Color
         ModellingRule: Optional
-        Value: '#000000'
+        Value: "#000000"
       - Name: FillColor
         Type: BaseDataVariableType
         DataType: Color
         ModellingRule: Optional
-        Value: '#ffffff'
+        Value: "#ffffff"
       - Name: LineThickness
         Type: BaseDataVariableType
         DataType: Size
@@ -3514,7 +3472,7 @@ Children:
         Type: BaseDataVariableType
         DataType: String
         ModellingRule: Optional
-        Value: M 0.000000 0.000000 L 233.000000 0.000000
+        Value: "M 0.000000 0.000000 L 233.000000 0.000000"
       - Name: HitTestVisible
         Type: BaseDataVariableType
         DataType: Boolean
@@ -3527,7 +3485,7 @@ Children:
         - Name: Kind
           Type: PropertyType
           DataType: NodeId
-          Value: /Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container
+          Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
         - Name: NodeClass
           Type: PropertyType
           DataType: NodePointerNodeClass

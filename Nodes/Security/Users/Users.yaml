@@ -9,4 +9,4 @@ Children:
   - Name: LocaleId
     Type: BaseDataVariableType
     DataType: LocaleId
-    Value: en-US
+    Value: "en-US"
