@@ -16,3 +16,36 @@ Children:
     Type: BaseDataVariableType
     DataType: Boolean
     Value: false
+- Name: ProductionDemo
+  Type: BaseObjectType
+  Children:
+  - Name: SelectedProgram
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "12 ROLLS / 6+6"
+    Id: g=9c3461eb36fb53d78a9ed5807b8443ba
+  - Name: TotalRolls
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=0e256ac5ee785da08873369b8108e71f
+  - Name: CompletedTrays
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=f2ef8ea0a04c59c5a893b6de32c7d324
+  - Name: LayerRolls
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=e09848be485c5fbf8989ddd1aca4cf54
+  - Name: SampleRolls
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=a9fac45000b5528bb0eb251f7ab938e2
+  - Name: SampleTrays
+    Type: BaseDataVariableType
+    DataType: Int64
+    Value: 0
+    Id: g=0e86712dd23a5a0f8075d1ae853daca3

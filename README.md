@@ -12,3 +12,10 @@ Verification: all YAML parses; sibling names unique; 184 Set targets resolve. Ac
 
 ## Rev07 Set pointer fix
 User runtime reported Method Set variable {Empty} not found. Relative DynamicLinks on 184 VariableToModify arguments replaced with explicit GUID NodeId values (Namespace 7), matching official Set serialization. Target nodes given stable deterministic GUIDs. This fixes the source binding representation; actual instance remapping and runtime behavior PENDING user test. First test DARK THEME, then ROBOTS, then AIR / TRAYS. Header REV07.
+
+## Rev08 Programs / Production
+User confirmed Rev07 buttons work. New shared Model/ProductionDemo stores selected program and manual demo counters across light/dark themes. Runtime restart persistence is NOT configured. Select 12 or 14 is a demo selection only, not a PLC/robot program load; 14 uses 6+6+2 and remains engineering-review format.
+
+Production buttons explicitly label 2 trays x12 or x14 and are independent test injections, not inferred from selection. Buffer release +6 counts separately to avoid double-counting output. Completed output counters increment only on pair-complete test. Rolls/min and trays/min are counts in a manually controlled fixed 60-second test window, not a timed rolling estimator. Clear sample and reset totals are local demo actions. Future actual authoritative PLC counters, timestamps, storage/retentivity and shift boundaries require interface design.
+
+Desktop: open source .optix or dated .optixz; compatible same/newer Optix, prefer 1.8.1.27. Upgrade a copy; newer project may not reopen in older Studio. Cloud Video limitation does not establish desktop codec success.
