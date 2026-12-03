@@ -7,7 +7,7 @@ Project:
  Company: ''
  Copyright: ''
  FormatVersion: 1
- ProductVersion: 1.8
+ ProductVersion: 1.7
  CoreVersion: 5.0
  EncryptionVersion: 1
  EncryptionMode: Secrets
@@ -15,7 +15,7 @@ Project:
   2:
    Uri: 'urn:FTOptix:UI'
    Module: FTOptix.UI
-   Version: 22.0
+   Version: 21.2
   3:
    Uri: 'urn:FTOptix:CoreBase'
    Module: FTOptix.CoreBase
@@ -23,11 +23,11 @@ Project:
   4:
    Uri: 'urn:FTOptix:Retentivity'
    Module: FTOptix.Retentivity
-   Version: 2.0
+   Version: 1.0
   5:
    Uri: 'urn:FTOptix:HMIProject'
    Module: FTOptix.HMIProject
-   Version: 11.0
+   Version: 9.0
   6:
    Uri: 'urn:FTOptix:NativeUI'
    Module: FTOptix.NativeUI
