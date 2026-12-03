@@ -49,3 +49,8 @@ Children:
     DataType: Int64
     Value: 0
     Id: g=0e86712dd23a5a0f8075d1ae853daca3
+  - Name: ActiveProgram
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "NONE / STOPPED"
+    Id: g=6b0abb7bb25c5a3aa673dc425581a91a

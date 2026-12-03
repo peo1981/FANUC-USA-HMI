@@ -19,3 +19,7 @@ User confirmed Rev07 buttons work. New shared Model/ProductionDemo stores select
 Production buttons explicitly label 2 trays x12 or x14 and are independent test injections, not inferred from selection. Buffer release +6 counts separately to avoid double-counting output. Completed output counters increment only on pair-complete test. Rolls/min and trays/min are counts in a manually controlled fixed 60-second test window, not a timed rolling estimator. Clear sample and reset totals are local demo actions. Future actual authoritative PLC counters, timestamps, storage/retentivity and shift boundaries require interface design.
 
 Desktop: open source .optix or dated .optixz; compatible same/newer Optix, prefer 1.8.1.27. Upgrade a copy; newer project may not reopen in older Studio. Cloud Video limitation does not establish desktop codec success.
+
+## Rev09 desktop media / command normalization
+New navigation calls normalized to include ArrayIndex=0, matching working Rev07 Set argument shape (68 omissions corrected); runtime cause/acceptance still PENDING. Local native Video re-enabled, muted looping playback starts via RUN; STOP stops video. Selected program stays visible in header, Active demo program is copied on RUN and cleared on STOP. These are local preview states, not PLC-confirmed program states.
+Open local FANUC_USA_HMI_Test_Rev00.optix from this checkout, not the MP4. Media path resolves to local ProjectFiles/Video automatically. Stop Studio before updating checkout; local Git sync is explicit, not automatic.
